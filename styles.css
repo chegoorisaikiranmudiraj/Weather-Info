@@ -150,9 +150,14 @@ button:hover {
 
 .content-grid {
   display: grid;
+  grid-template-columns: 1fr 2fr;
   gap: 20px;
-  display: flex;
-  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .hero-card,
