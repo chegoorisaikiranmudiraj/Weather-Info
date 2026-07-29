@@ -151,6 +151,8 @@ button:hover {
 .content-grid {
   display: grid;
   gap: 20px;
+  display: flex;
+  justify-content: center;
 }
 
 .hero-card,
